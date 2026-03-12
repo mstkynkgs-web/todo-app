@@ -1,0 +1,10 @@
+{
+    "[typescript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features",
+        "editor.formatOnSave": true
+    },
+    // または、保存時のアクションを「インデント調整のみ」に限定する（言語問わず）
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "never"
+    }
+}
